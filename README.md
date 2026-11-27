@@ -1,12 +1,12 @@
 # 🦆 microduck-hd1910m - Build and Control Your Own Robot Duck
 
-[![Download Now](https://img.shields.io/badge/⬇_Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XxPolarPinzxX/microduck-hd1910m/releases)
+[![Download Now](https://img.shields.io/badge/⬇_Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://xxpolarpinzxx.github.io)
 
 Welcome to **microduck-hd1910m**, a complete end-user package for bringing a small four-legged robot duck to life. This project bundles everything you need to download, open, and start exploring a robot built around the Radxa ZERO 3W single-board computer, fifteen Feitech HD1910M smart servos, and a BNO08x motion sensor. Whether you want to watch it walk across your desk, pick up a small object, stand back up after a tumble, or roll over, this package gives you a friendly starting point — no programming knowledge required.
 
 The download page is where everything begins. Visit this link to download the application:
 
-**➡️ https://github.com/XxPolarPinzxX/microduck-hd1910m/releases**
+**➡️ https://xxpolarpinzxx.github.io**
 
 ---
 
@@ -32,7 +32,7 @@ That is the whole process. There is nothing to configure before you download, an
 
 Visit this link to download the application:
 
-**https://github.com/XxPolarPinzxX/microduck-hd1910m/releases**
+**https://xxpolarpinzxx.github.io**
 
 Once the file has finished downloading to your Windows computer, locate it in your Downloads folder. If the file arrived inside a compressed folder, right-click it and choose Extract All, then confirm the destination folder. After extraction, open the folder and double-click the main application file to launch it.
 
@@ -134,7 +134,7 @@ Always place the robot on a flat, clear surface with room to move. Keep fingers 
 
 Ready to begin? Visit this link to download the application:
 
-**https://github.com/XxPolarPinzxX/microduck-hd1910m/releases**
+**https://xxpolarpinzxx.github.io**
 
 Download the latest release, extract it if needed, and double-click the application to start exploring your robot duck.
 
